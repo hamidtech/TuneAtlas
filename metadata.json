@@ -1,0 +1,6 @@
+{
+  "name": "TuneAtlas",
+  "description": "Your music. In perfect order. Local-first music library manager, metadata editor, duplicate finder, lyrics & artwork manager, and Media3 music player.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

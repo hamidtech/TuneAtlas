@@ -1,0 +1,315 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- هویت برنامه و پرچم جهت چیدمان راست‌به‌چپ -->
+    <string name="app_name">TuneAtlas</string>
+    <string name="app_tagline">موسیقی شما، در نظمی بی‌نقص.</string>
+    <string name="app_footer">ساخته شده با ❤️ حمید</string>
+    <!-- پرچم جهت راست‌به‌چپ برای زبان فارسی -->
+    <bool name="is_rtl">true</bool>
+
+    <!-- ناوبری اصلی -->
+    <string name="nav_library">کتابخانه</string>
+    <string name="nav_tools">سلامت و ابزار</string>
+    <string name="nav_review">بازبینی</string>
+    <string name="nav_history">تاریخچه</string>
+    <string name="nav_settings">تنظیمات</string>
+
+    <!-- کنش‌های عمومی و مقادیر پیش‌فرض -->
+    <string name="action_save">ذخیره</string>
+    <string name="action_cancel">انصراف</string>
+    <string name="action_close">بستن</string>
+    <string name="action_back">بازگشت</string>
+    <string name="action_edit">ویرایش</string>
+    <string name="action_clear">پاک کردن</string>
+    <string name="action_delete">حذف</string>
+    <string name="action_add">افزودن</string>
+    <string name="action_apply">اعمال</string>
+    <string name="action_rename">تغییر نام</string>
+    <string name="unknown_artist">هنرمند ناشناس</string>
+    <string name="unknown_album">آلبوم ناشناس</string>
+    <string name="no_album">بدون آلبوم</string>
+    <string name="single_release">تک‌آهنگ</string>
+    <string name="untitled_track">بدون عنوان</string>
+    <string name="format_audio_fallback">صوتی</string>
+    <string name="health_badge_percent">%1$d٪</string>
+
+    <!-- پوسته و زبان -->
+    <string name="theme_system">پیش‌فرض سیستم</string>
+    <string name="theme_light">روشن</string>
+    <string name="theme_dark">تیره</string>
+    <string name="lang_auto">خودکار سیستم</string>
+    <string name="lang_english">English (LTR)</string>
+    <string name="lang_persian">فارسی / Persian (RTL)</string>
+
+    <!-- زیرتب‌ها و مرتب‌سازی -->
+    <string name="tab_tracks">قطعات</string>
+    <string name="tab_albums">آلبوم‌ها</string>
+    <string name="tab_artists">هنرمندان</string>
+    <string name="tab_folders">پوشه‌ها</string>
+    <string name="tab_playlists">فهرست پخش</string>
+    <string name="sort_title">عنوان</string>
+    <string name="sort_artist">هنرمند</string>
+    <string name="sort_recent">تازه‌افزوده‌شده</string>
+    <string name="sort_health_low">کمترین امتیاز سلامت</string>
+
+    <!-- صفحه کتابخانه -->
+    <string name="library_stats_ready">%1$d قطعه • آماده</string>
+    <string name="library_stats_health">%1$d قطعه • %2$d٪ سلامت</string>
+    <string name="library_scan_device">اسکن دستگاه</string>
+    <string name="library_scanning">در حال اسکن…</string>
+    <string name="library_add_folder_sd">افزودن پوشه / کارت حافظه</string>
+    <string name="library_scan_progress">%1$s (%2$d)</string>
+    <string name="library_search_placeholder">جستجوی نام قطعه، هنرمند، سبک…</string>
+    <string name="library_clear_search">پاک کردن جستجو</string>
+    <string name="library_sort_order">ترتیب نمایش</string>
+    <string name="library_filter_favorites">محبوب‌ها</string>
+    <string name="library_filter_all_formats">همه فرمت‌ها</string>
+    <string name="library_album_meta">%1$s • %2$d قطعه</string>
+    <string name="library_artist_meta">%1$d آلبوم • %2$d قطعه</string>
+    <string name="library_link_saf_folder">اتصال پوشه حافظه داخلی یا کارت SD (SAF)</string>
+    <string name="library_no_saf_folders">هنوز پوشه‌ای از طریق SAF متصل نشده است. برای دسترسی دائمی خواندن و نوشتن، یک پوشه موسیقی یا کارت حافظه انتخاب کنید.</string>
+    <string name="library_saf_folder_tracks">%1$d قطعه نمایه‌شده</string>
+    <string name="library_unlink_folder">قطع اتصال پوشه</string>
+    <string name="library_new_playlist">فهرست پخش جدید</string>
+    <string name="library_playlist_subtitle">فهرست پخش سفارشی TuneAtlas</string>
+    <string name="library_create_playlist_title">ساخت فهرست پخش</string>
+    <string name="library_playlist_name_label">نام فهرست پخش</string>
+    <string name="library_create_button">ایجاد</string>
+    <string name="library_add_to_playlist_title">افزودن به فهرست پخش</string>
+    <string name="library_no_playlists_hint">هنوز فهرست پخشی ساخته نشده است. ابتدا در تب فهرست پخش یکی بسازید.</string>
+    <string name="library_empty_title">اطلس موسیقی شما آماده است</string>
+    <string name="library_empty_body">حافظه صوتی دستگاه را اسکن کنید یا پوشه / کارت حافظه را از طریق SAF متصل کنید. پشتیبانی از MP3، FLAC، WAV، M4A، AAC، OGG، OPUS، WMA، ALAC و AIFF.</string>
+    <string name="library_empty_scan_btn">اسکن حافظه</string>
+    <string name="library_empty_pick_btn">انتخاب پوشه</string>
+    <string name="library_empty_art_desc">تصویر وضعیت خالی کتابخانه موسیقی</string>
+    <string name="track_currently_playing">در حال پخش</string>
+    <string name="track_favorite_desc">علاقه‌مندی</string>
+    <string name="track_add_playlist_desc">افزودن به فهرست پخش</string>
+    <string name="track_edit_tags_desc">ویرایش برچسب‌ها</string>
+
+    <!-- پخش‌کننده و صفحه در حال پخش -->
+    <string name="player_now_playing">در حال پخش</string>
+    <string name="player_now_playing_art_desc">کاور قطعه در حال پخش</string>
+    <string name="player_album_art_desc">کاور آلبوم</string>
+    <string name="player_minimize_desc">کوچک‌سازی پخش‌کننده</string>
+    <string name="player_edit_metadata_desc">ویرایش اطلاعات قطعه</string>
+    <string name="player_tab_player">پخش‌کننده</string>
+    <string name="player_tab_lyrics">متن ترانه</string>
+    <string name="player_tab_queue">صف پخش (%1$d)</string>
+    <string name="player_tech_line">%1$s • %2$d کیلوبیت</string>
+    <string name="player_play_desc">پخش</string>
+    <string name="player_pause_desc">توقف</string>
+    <string name="player_play_pause_desc">پخش یا توقف</string>
+    <string name="player_next_desc">قطعه بعدی</string>
+    <string name="player_previous_desc">قطعه قبلی</string>
+    <string name="player_shuffle_desc">پخش تصادفی</string>
+    <string name="player_repeat_desc">حالت تکرار</string>
+    <string name="player_speed_label">%1$s برابر</string>
+    <string name="player_no_lyrics">هنوز متنی ذخیره نشده است.\nاز ویرایشگر قطعه ← جستجو در MusicBrainz و LRCLIB برای دریافت متن همگام استفاده کنید.</string>
+
+    <!-- داشبورد سلامت و ابزارها -->
+    <string name="tools_tab_health">سلامت</string>
+    <string name="tools_tab_duplicates">تکراری‌ها (%1$d)</string>
+    <string name="tools_tab_organizer">سازماندهی</string>
+    <string name="tools_tab_json">استودیو JSON</string>
+    <string name="health_score_title">امتیاز سلامت کتابخانه</string>
+    <string name="health_score_summary">%1$d قطعه نمایه‌شده • %2$d مورد نیازمند تکمیل</string>
+    <string name="health_breakdown">بدون کاور: %1$d • بدون متن: %2$d • برچسب ناقص: %3$d</string>
+    <string name="health_lookup_free_dbs">MusicBrainz + LRCLIB</string>
+    <string name="health_lookup_ai_assist">کمک هوش مصنوعی</string>
+    <string name="duplicates_empty">فایل تکراری یافت نشد.\nدر هر اسکن، هش دقیق فایل و شباهت عنوان و مدت‌زمان بررسی می‌شود.</string>
+    <string name="duplicates_group_header">%1$s (%2$d٪)</string>
+    <string name="duplicates_reclaimable">صرفه‌جویی ~%1$s</string>
+    <string name="duplicates_member_meta">%1$d کیلوبیت • %2$s</string>
+    <string name="duplicates_keep_best">بهترین نسخه</string>
+    <string name="duplicates_archive">بایگانی</string>
+    <string name="organizer_title">سازماندهی پوشه و نام فایل</string>
+    <string name="organizer_tokens_hint">الگوها: {AlbumArtist}, {Artist}, {Album}, {TrackNumber}, {Title}, {Year}, {Genre}, {ext}</string>
+    <string name="organizer_template_label">الگوی مسیر</string>
+    <string name="organizer_preview_btn">پیش‌نمایش آزمایشی</string>
+    <string name="organizer_apply_count">اعمال (%1$d)</string>
+    <string name="organizer_current_prefix">مسیر فعلی: %1$s</string>
+    <string name="organizer_conflict_reason">تداخل مسیر مقصد (شماره %1$d)</string>
+    <string name="json_studio_title">خروجی و ورودی ساختاریافته JSON</string>
+    <string name="json_studio_desc">قطعات نیازمند اصلاح را با قالب tuneatlas_export_v1 برای تحلیل در ابزارهای هوش مصنوعی خروجی بگیرید و JSON اصلاح‌شده را برای بازبینی در زیر وارد کنید.</string>
+    <string name="json_export_low_health">خروجی موارد نیازمند اصلاح</string>
+    <string name="json_export_all">خروجی همه قطعات</string>
+    <string name="json_import_title">ورود اصلاحات JSON هوش مصنوعی</string>
+    <string name="json_import_label">متن JSON با قالب tuneatlas_export_v1 را جای‌گذاری کنید</string>
+    <string name="json_import_submit">اعتبارسنجی و ارسال به مرکز بازبینی</string>
+    <string name="json_exported_dialog_title">خروجی JSON برنامه TuneAtlas</string>
+    <string name="json_exported_dialog_desc">این ساختار JSON را به هوش مصنوعی بدهید و نتیجه را به مرکز بازبینی برگردانید.</string>
+    <string name="json_copy_btn">کپی JSON</string>
+
+    <!-- برچسب خطاهای سلامت -->
+    <string name="issue_missing_title">عنوان نامشخص</string>
+    <string name="issue_missing_artist">هنرمند نامشخص</string>
+    <string name="issue_missing_album">آلبوم نامشخص</string>
+    <string name="issue_missing_year">سال انتشار نامشخص</string>
+    <string name="issue_missing_artwork">بدون تصویر کاور</string>
+    <string name="issue_missing_lyrics">بدون متن ترانه</string>
+    <string name="issue_messy_filename">نام فایل نامنظم</string>
+    <string name="issue_duplicate_candidate">احتمال تکراری بودن</string>
+    <string name="issue_encoding_warning">هشدار کدگذاری متن (Mojibake)</string>
+
+    <!-- مرکز بازبینی -->
+    <string name="review_title">مرکز بازبینی</string>
+    <string name="review_pending_subtitle">%1$d پیشنهاد در انتظار تایید شما</string>
+    <string name="review_clear_rejected">پاک کردن ردشده‌ها</string>
+    <string name="review_empty">صف بازبینی خالی است.\nپیشنهادهای MusicBrainz، Cover Art Archive، LRCLIB، هوش مصنوعی و ورودی‌های JSON قبل از تغییر فایل‌ها اینجا نمایش داده می‌شوند.</string>
+    <string name="review_source_confidence">%1$s • %2$d٪</string>
+    <string name="review_track_line">قطعه: %1$s — %2$s</string>
+    <string name="review_approve_apply">تایید و اعمال</string>
+    <string name="review_reject">رد کردن</string>
+    <string name="review_diff_title">عنوان</string>
+    <string name="review_diff_artist">هنرمند</string>
+    <string name="review_diff_album">آلبوم</string>
+    <string name="review_diff_album_artist">هنرمند آلبوم</string>
+    <string name="review_diff_year">سال</string>
+    <string name="review_diff_genre">سبک</string>
+    <string name="review_diff_artwork">تصویر کاور</string>
+    <string name="review_diff_lyrics">متن ترانه</string>
+    <string name="review_artwork_ready">نشانی تصویر آماده است</string>
+    <string name="review_lyrics_lines">%1$d خط متن دریافت شد</string>
+    <string name="status_pending">در انتظار</string>
+    <string name="status_approved">تاییدشده</string>
+    <string name="status_rejected">ردشده</string>
+    <string name="status_applied">اعمال‌شده</string>
+
+    <!-- تاریخچه و پشتیبان‌ها -->
+    <string name="history_vault_title">گاوصندوق پشتیبان و بازگشت</string>
+    <string name="history_vault_size">حافظه پشتیبان فیزیکی: %1$s</string>
+    <string name="history_clean_btn">پاک‌سازی</string>
+    <string name="history_empty">هنوز تغییری روی فایل یا برچسب انجام نشده است.\nپیش از هر ویرایش، تغییر نام، سازماندهی یا بایگانی تکراری‌ها، نسخه پشتیبان خودکار اینجا ثبت می‌شود.</string>
+    <string name="history_physical_backup">پشتیبان فیزیکی آماده</string>
+    <string name="history_metadata_snapshot">اسنپ‌شات متادیتا</string>
+    <string name="history_undo_btn">بازگردانی (Undo)</string>
+    <string name="history_rolled_back">بازگردانی شد</string>
+
+    <!-- تنظیمات و مدیریت هوش مصنوعی -->
+    <string name="settings_appearance_title">ظاهر و بومی‌سازی</string>
+    <string name="settings_theme_label">پوسته</string>
+    <string name="settings_language_label">زبان و جهت چیدمان (LTR / RTL)</string>
+    <string name="settings_direction_active">جهت فعال چیدمان: %1$s</string>
+    <string name="settings_direction_rtl">راست‌به‌چپ (RTL)</string>
+    <string name="settings_direction_ltr">چپ‌به‌راست (LTR)</string>
+    <string name="settings_id_priority_title">اولویت شناسایی موسیقی</string>
+    <string name="settings_prioritize_dbs_title">اولویت با پایگاه‌های تخصصی رایگان</string>
+    <string name="settings_prioritize_dbs_sub">ابتدا MusicBrainz، AcoustID، Cover Art Archive و LRCLIB را پیش از هوش مصنوعی پولی بررسی کن</string>
+    <string name="settings_auto_lyrics_title">دریافت خودکار متن همگام (LRCLIB)</string>
+    <string name="settings_auto_lyrics_sub">دریافت زمان‌بندی .lrc هنگام جستجوی متادیتا</string>
+    <string name="settings_auto_artwork_title">دریافت خودکار کاور آلبوم (CAA)</string>
+    <string name="settings_auto_artwork_sub">جستجو در Cover Art Archive برای نسخه‌های MusicBrainz</string>
+    <string name="settings_acoustid_saved">کلید AcoustID: %1$s</string>
+    <string name="settings_acoustid_optional">کلید کلاینت AcoustID (اختیاری)</string>
+    <string name="settings_acoustid_replace_hint">جایگزینی کلید (غیرقابل مشاهده)</string>
+    <string name="settings_acoustid_enter_hint">کلید AcoustID را وارد کنید</string>
+    <string name="settings_ai_manager_title">مدیریت ارائه‌دهندگان هوش مصنوعی</string>
+    <string name="settings_ai_manager_sub">کلیدهای API با Android Keystore رمزنگاری می‌شوند و پس از ذخیره هرگز نمایش داده نمی‌شوند.</string>
+    <string name="settings_provider_meta">%1$s • %2$s</string>
+    <string name="settings_provider_local_no_key">میزبان محلی (بدون نیاز به کلید)</string>
+    <string name="settings_provider_no_key">کلیدی ذخیره نشده</string>
+    <string name="settings_provider_encrypted">رمزنگاری‌شده (مخفی)</string>
+    <string name="settings_revoke_key">لغو کلید</string>
+    <string name="settings_configure_provider_desc">پیکربندی ارائه‌دهنده</string>
+    <string name="settings_delete_provider_desc">حذف ارائه‌دهنده</string>
+    <string name="settings_dialog_ai_title">پیکربندی ارائه‌دهنده هوش مصنوعی</string>
+    <string name="settings_dialog_preset">الگوی ارائه‌دهنده</string>
+    <string name="settings_dialog_display_name">نام نمایشی</string>
+    <string name="settings_dialog_base_url">نشانی پایه (HTTPS یا Ollama محلی)</string>
+    <string name="settings_dialog_model_id">شناسه مدل</string>
+    <string name="settings_dialog_key_replace">کلید جدید وارد کنید (کلید قبلی مخفی می‌ماند)</string>
+    <string name="settings_dialog_key_new">کلید API (ذخیره یک‌طرفه در Keystore)</string>
+    <string name="settings_dialog_enabled">ارائه‌دهنده فعال است</string>
+    <string name="settings_about_desc">مدیریت کتابخانه موسیقی متن‌باز و محلی • مجوز Apache 2.0\nتوسعه‌یافته توسط حمید جمالی</string>
+    <string name="ai_preset_openai">OpenAI / سازگار</string>
+    <string name="ai_preset_openrouter">OpenRouter</string>
+    <string name="ai_preset_groq">Groq</string>
+    <string name="ai_preset_ollama">Ollama (محلی)</string>
+    <string name="ai_preset_custom">سرویس سفارشی OpenAI</string>
+
+    <!-- ویرایشگر جزئیات و برچسب -->
+    <string name="editor_title">ویرایشگر متادیتا</string>
+    <string name="editor_cover_art_desc">تصویر کاور قطعه</string>
+    <string name="editor_tech_summary">%1$d کیلوبیت • %2$d هرتز • %3$s</string>
+    <string name="editor_choose_cover_art">انتخاب تصویر کاور</string>
+    <string name="editor_ai_normalize">اصلاح با هوش مصنوعی</string>
+    <string name="editor_field_title">عنوان</string>
+    <string name="editor_field_artist">هنرمند</string>
+    <string name="editor_field_album">آلبوم</string>
+    <string name="editor_field_album_artist">هنرمند آلبوم</string>
+    <string name="editor_field_track_num">شماره قطعه</string>
+    <string name="editor_field_disc_num">شماره دیسک</string>
+    <string name="editor_field_year">سال</string>
+    <string name="editor_field_genre">سبک</string>
+    <string name="editor_field_comment">توضیحات / یادداشت</string>
+    <string name="editor_field_lyrics">متن ترانه (ساده یا همگام [mm:ss.xx] LRC)</string>
+    <string name="editor_file_info_title">مشخصات فنی و فایل</string>
+    <string name="editor_file_info_meta">استاندارد برچسب: %1$s • منبع: %2$s\nمسیر: %3$s</string>
+    <string name="editor_health_checks">بررسی سلامت: %1$s</string>
+    <string name="editor_filename_label">نام فایل (بدون پسوند .%1$s)</string>
+
+    <!-- پیام‌های وضعیت و اسنک‌بار -->
+    <string name="msg_permission_denied">مجوز دسترسی صوتی داده نشد. همچنان می‌توانید پوشه‌ها را با «افزودن پوشه / کارت حافظه» متصل کنید.</string>
+    <string name="msg_scan_finished">اسکن پایان یافت: %1$d قطعه صوتی نمایه‌سازی شد.</string>
+    <string name="msg_scan_failed">اسکن کتابخانه ناموفق بود.</string>
+    <string name="msg_folder_linked">پوشه متصل و اسکن شد (%1$d قطعه در کاتالوگ).</string>
+    <string name="msg_folder_open_failed">امکان باز کردن پوشه وجود ندارد.</string>
+    <string name="msg_folder_unlinked">اتصال پوشه از فهرست SAF قطع شد.</string>
+    <string name="msg_playlist_created">فهرست پخش «%1$s» ایجاد شد.</string>
+    <string name="msg_playlist_track_added">قطعه به فهرست پخش اضافه شد.</string>
+    <string name="msg_tags_saved_file">برچسب‌ها مستقیماً در فایل و کاتالوگ همراه با پشتیبان ذخیره شدند.</string>
+    <string name="msg_tags_saved_catalog">در کاتالوگ و پشتیبان TuneAtlas ذخیره شد (برای نوشتن مستقیم MP3/FLAC دسترسی SAF بدهید).</string>
+    <string name="msg_tags_save_failed">ذخیره برچسب‌ها ناموفق بود.</string>
+    <string name="msg_rename_disk">نام فایل به %1$s تغییر یافت</string>
+    <string name="msg_rename_catalog">نام فایل در کاتالوگ به‌روزرسانی شد (%1$s)</string>
+    <string name="msg_rename_failed">تغییر نام ناموفق بود.</string>
+    <string name="msg_lookup_added">%1$d پیشنهاد به مرکز بازبینی اضافه شد.</string>
+    <string name="msg_lookup_none">مورد جدیدی برای این قطعه یافت نشد.</string>
+    <string name="msg_lookup_failed">جستجوی متادیتا ناموفق بود.</string>
+    <string name="msg_suggestion_applied">پیشنهاد اعمال شد. %1$s</string>
+    <string name="msg_suggestion_apply_failed">امکان اعمال پیشنهاد وجود نداشت.</string>
+    <string name="msg_suggestion_rejected">پیشنهاد رد شد.</string>
+    <string name="msg_duplicate_archived">فایل تکراری با ایمنی بایگانی شد. امکان بازگردانی در تاریخچه وجود دارد.</string>
+    <string name="msg_duplicate_failed">بایگانی فایل تکراری ناموفق بود.</string>
+    <string name="msg_organize_applied">%1$d قطعه با ثبت پشتیبان کامل سازماندهی شدند.</string>
+    <string name="msg_organize_failed">سازماندهی ناموفق بود.</string>
+    <string name="msg_rollback_success">بازگردانی شد: %1$s</string>
+    <string name="msg_rollback_failed">بازگردانی ناموفق بود.</string>
+    <string name="msg_backups_cleared">%1$d فایل پشتیبان پاک‌سازی شد.</string>
+    <string name="msg_json_imported">%1$d پیشنهاد اصلاحی وارد مرکز بازبینی شد.</string>
+    <string name="msg_json_invalid">قالب JSON نامعتبر است.</string>
+    <string name="msg_provider_saved_with_key">ارائه‌دهنده ذخیره و کلید API در Android Keystore رمزنگاری شد.</string>
+    <string name="msg_provider_saved">پیکربندی %1$s ذخیره شد.</string>
+    <string name="msg_provider_key_failed">رمزنگاری کلید API ناموفق بود.</string>
+    <string name="msg_provider_invalid">پیکربندی ارائه‌دهنده نامعتبر است.</string>
+    <string name="msg_provider_key_cleared">کلید API رمزنگاری‌شده پاک شد.</string>
+    <string name="msg_provider_removed">ارائه‌دهنده هوش مصنوعی حذف شد.</string>
+    <string name="msg_acoustid_saved">کلید AcoustID در Android Keystore رمزنگاری شد.</string>
+    <string name="msg_acoustid_failed">ذخیره کلید AcoustID ناموفق بود.</string>
+    <string name="msg_acoustid_cleared">کلید AcoustID پاک شد.</string>
+    <string name="scan_phase_idle">آماده</string>
+    <string name="scan_phase_discovering">در حال یافتن فایل‌های صوتی…</string>
+    <string name="scan_phase_mediastore">در حال اسکن حافظه MediaStore…</string>
+    <string name="scan_phase_folder">در حال اسکن پوشه: %1$s</string>
+    <string name="scan_phase_duplicates">تشخیص تکراری‌ها و ساخت اطلس…</string>
+    <string name="scan_phase_completed">تکمیل شد</string>
+    <string name="scan_phase_error">خطا در اسکن</string>
+
+    <!-- برچسب مقادیر ثابت -->
+    <string name="op_tag_edit">ویرایش برچسب</string>
+    <string name="op_file_rename">تغییر نام فایل</string>
+    <string name="op_folder_organize">سازماندهی پوشه</string>
+    <string name="op_duplicate_quarantine">بایگانی تکراری</string>
+    <string name="op_batch_apply">اعمال دسته‌ای بازبینی</string>
+    <string name="op_restore">بازگردانی پشتیبان</string>
+    <string name="dup_match_exact_hash">هش دقیق فایل</string>
+    <string name="dup_match_metadata_duration">عنوان + هنرمند + زمان</string>
+    <string name="dup_match_fuzzy_similar">شباهت نام و حجم</string>
+    <string name="source_musicbrainz">MusicBrainz</string>
+    <string name="source_acoustid">AcoustID</string>
+    <string name="source_cover_art_archive">Cover Art Archive</string>
+    <string name="source_lrclib">LRCLIB</string>
+    <string name="source_ai_provider">دستیار هوش مصنوعی</string>
+    <string name="source_json_import">ورود JSON</string>
+</resources>
